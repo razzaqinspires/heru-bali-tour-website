@@ -14,8 +14,8 @@ Website draft untuk Heru Bali Tour, dibuat oleh Razzaq Ventures. Identitas visua
 ## Kontak yang dikonfigurasi
 
 - Nama bisnis: HERU BALI TOUR
-- WhatsApp: 0823 2258 9437
-- Format tautan WhatsApp: `https://wa.me/6282322589437`
+- WhatsApp: +62 831-9390-5842
+- Format tautan WhatsApp: `https://wa.me/6283193905842`
 
 Nomor di atas dimasukkan berdasarkan informasi yang diberikan klien.
 
