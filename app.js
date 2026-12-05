@@ -1,6 +1,6 @@
 /* HERU BALI TOUR website — business contact configured from client-provided details. */
 const SITE_CONFIG = {
-  whatsappNumber: "6282322589437", // Client-provided WhatsApp: 0823 2258 9437
+  whatsappNumber: "6283193905842",
   businessName: "HERU BALI TOUR"
 };
 
